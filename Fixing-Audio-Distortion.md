@@ -16,5 +16,5 @@ Should work with 70 and 76
 **WakeConfigData**
 
 ```
-02170C0201470C02
+02170C02 01470C02
 ```
