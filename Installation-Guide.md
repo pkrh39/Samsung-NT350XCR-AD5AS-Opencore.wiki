@@ -63,4 +63,4 @@ setup_var_cv SaSetup 0xf5 0x1 0x2
 setup_var_cv SaSetup 0xf6 0x1 0x3
 ```
 
-After setting DVMT to 64M, you can remove `framebuffer-unifiedmem` property from `DeviceProperties`.
+After setting DVMT to 64M, you can remove `framebuffer-stolenmem` property from `DeviceProperties`.
