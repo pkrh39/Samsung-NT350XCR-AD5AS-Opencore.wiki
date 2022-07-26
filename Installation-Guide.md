@@ -10,7 +10,7 @@ You can use [GenSMBIOS](https://github.com/corpnewt/GenSMBIOS) to generate the n
 
 ## Replacing NVMe SSD
 
-To use macOS with pm991 installed, follow this [link](https://github.com/tylernguyen/x1c6-hackintosh/issues/43) to add `HackrNVMeFamily.kext` and `SSDT-NVME.aml` to your EFI. To boot on pm991, install macOS on a compatible drive and clone the partition to pm991.
+To use macOS with pm991 installed, get `HackrNVMeFamily.kext` from [here](https://github.com/tylernguyen/x1c6-hackintosh/issues/43#issuecomment-609677868) and add  to your EFI&config and enable `SSDT-NVME.aml` in `config.plist`. To boot on pm991, install macOS on a compatible drive and clone the partition to pm991.
 
 If you want to replace the NVMe drive, avoid PM981,PM991,Micron 2200S, and SK Hynix PC711.
 
