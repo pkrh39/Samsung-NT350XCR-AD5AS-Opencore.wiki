@@ -1,5 +1,5 @@
 This is needed to enable 4K display output.
-Values below are only applicable for NT350XCR/350XCJ with BIOS version P00RFS.
+Values below are only applicable for NT350XCR/350XCJ with BIOS version P00RFS and P01RFS.
 **Double check your BIOS version!! Wrong offset might brick your machine!!**
 
 |Item|Address|Configuration|Options|Default|Recommended|
